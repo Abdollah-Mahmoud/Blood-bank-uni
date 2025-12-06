@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Donate Blood</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        background-image: url("photos/donate.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container2 {
+        background: white;
+        width: 500px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        box-sizing: border-box;
+      }
+      select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+      }
+
+      .terms {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        margin: 10px 0;
+      }
+
+      .terms input {
+        width: auto;
+        margin: 0;
+      }
+
+      a {
+        display: block;
+        margin-top: 15px;
+        text-decoration: none;
+        color: #b10000;
+      }
+
+      .submit-btn {
+        display: block;
+        width: 100%;
+        padding-bottom: 12px;
+        padding-top: 12px;
+        background: red;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 5px;
+        text-align: center;
+      }
+      .submit-btn:hover {
+        background-color: #b10000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container2">
+      <h2>Donate Blood</h2>
+      <input type="text" placeholder="Full Name" />
+      <input type="number" placeholder="Age" />
+
+      <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <select>
+        <option>Select Blood Type</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+
+      <label class="terms">
+        <input type="checkbox" />
+        I agree to the Terms and Conditions
+      </label>
+
+      <a href="submit.html" class="submit-btn">Submit</a>
+      <a href="index.html">Back</a>
+    </div>
+  </body>
+</html>
